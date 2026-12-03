@@ -127,9 +127,7 @@ Then open http://localhost:7860 in a browser.
 
 ## Live App Link (Render)
 
-Deployed on Render instead of Hugging Face, as allowed in the course announcement.
-
-**Link:** TODO: paste the Render link here
+**Link:** [TODO: paste the Render link here](https://projectcisc121finnkonkin.onrender.com/?)
 
 ## Testing
 
