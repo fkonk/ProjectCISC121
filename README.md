@@ -205,4 +205,4 @@ These cases were run on the app's own code: the same input checking, scoring and
 - Gradio documentation: https://www.gradio.app/docs
 - CISC 121 project guidelines and the Render deployment announcement
 
-**AI acknowledgment:** TODO (Finn to fill in)
+**AI acknowledgment:** This project was built with AI assistance (Level 4, allowed for the project). I used Claude through Claude Code. I chose the problem (Scholarship Shortlist), the algorithm (Merge Sort) and the scoring formula. I did the problem breakdown (decomposition, pattern recognition, abstraction and the flowchart) on my own first, then went over it with Claude to fill in the details. I wrote a working version of the Merge Sort, then went back and forth with Claude reviewing the code, and Claude helped build the Gradio interface and animation. I tested the app on a range of edge cases and checked the results were correct. Finally, Claude helped me organize and format the code and write up the README. I understand and can explain every part of the code.
