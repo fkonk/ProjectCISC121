@@ -127,7 +127,7 @@ Then open http://localhost:7860 in a browser.
 
 ## Live App Link (Render)
 
-**Link:** https://projectcisc121finnkonkin.onrender.com/?
+**Link:** [https://projectcisc121finnkonkin.onrender.com/?](https://projectcisc121finnkonkin.onrender.com/)
 
 ## Testing
 
